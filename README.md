@@ -1,4 +1,4 @@
-# ✦ ResumeIQ – AI Resume Analyzer & Job Match Optimizer
+# ResumeIQ – AI Resume Analyzer & Job Match Optimizer
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Framework-Streamlit-FF4B4B)
@@ -709,4 +709,4 @@ Users are responsible for verifying all suggested resume improvements. Never inc
 
 If you find this project useful, consider giving it a star on GitHub.
 
-**ResumeIQ – Make Every Application Count.** ✦
+**ResumeIQ – Make Every Application Count.** 
