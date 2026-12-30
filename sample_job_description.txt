@@ -1,0 +1,17 @@
+Junior AI/ML Intern
+
+We are looking for an undergraduate student interested in artificial intelligence and machine learning.
+
+Responsibilities:
+- Assist with data cleaning, exploratory data analysis and visualization.
+- Build and evaluate machine learning models for classification and regression.
+- Work with Python, Pandas, NumPy and scikit-learn.
+- Explore deep learning, NLP and computer vision applications.
+- Communicate findings and document experiments.
+- Collaborate using Git and Jupyter Notebook.
+
+Preferred skills:
+Python, SQL, machine learning, deep learning, artificial intelligence, data science, Pandas, NumPy, scikit-learn, TensorFlow, NLP, computer vision, data visualization, Git, Jupyter Notebook, statistics.
+
+Eligibility:
+Currently pursuing a bachelor's degree in Computer Science, Artificial Intelligence, Data Science or a related field.
